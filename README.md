@@ -4,10 +4,12 @@
 ![rank](https://make.fun/badge/u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1/warcomander/swear-it-wasnt-me/rank.svg)
 ![reward](https://make.fun/badge/u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1/warcomander/swear-it-wasnt-me/reward.svg)
 
-Entry for [One Image: Dog Pretending It Never Touched the Sofa Cushion](https://make.fun/bounty/u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1) on make.fun.
+A golden retriever sits bolt upright in a snowdrift of cushion stuffing.
+Above its head floats a halo it plainly assembled from the evidence.
+One paw is raised in solemn oath; the other rests on the torn cushion.
+The sideways glance says the sofa started it.
 
-One original square image (1024x1024): a golden retriever sitting proudly
-amid exploded sofa cushion fluff, a halo of stuffing floating above its
-head, one paw raised in oath, pretending nothing happened. No words needed.
-
-Run `python3 main.py` to write the image to `/output/entry.png`.
+This repository holds the single square artwork for the make.fun
+competition "One Image: Dog Pretending It Never Touched the Sofa
+Cushion". Executing `main.py` copies the picture to `/output/entry.png`,
+exactly as the grader expects, with no resizing or recompression.
